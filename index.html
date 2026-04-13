@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexCode | Desarrollo Digital & Software</title>
+    <meta name="description" content="Creamos software a medida, aplicaciones web y soluciones digitales que impulsan el crecimiento de tu empresa.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#hero" class="navbar-logo">
+                <img src="img/logonegro.png" alt="ApexCode">
+            </a>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#tecnologias">Tecnologías</a></li>
+                <li><a href="#contacto" class="btn-nav">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="img/header-looped.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    CREAMOS<br>
+                    SOFTWARE QUE<br>
+                    <span class="highlight">TRANSFORMA</span><br>
+                    TU NEGOCIO
+                </h1>
+                <p class="hero-subtitle">Desarrollo digital a medida para empresas que buscan resultados reales.</p>
+                <div class="hero-cta">
+                    <a href="#contacto" class="btn btn-primary">HABLEMOS →</a>
+                    <a href="#servicios" class="btn btn-secondary">VER SERVICIOS</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="150">0</div>
+                    <div class="stat-label">Proyectos entregados</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="98">0</div>
+                    <div class="stat-label">% Satisfacción</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="5">0</div>
+                    <div class="stat-label">Años de experiencia</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="24">0</div>
+                    <div class="stat-label">Soporte 24/7</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line">Lo que</span>
+                <span class="title-line highlight">hacemos mejor</span>
+            </h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=300&fit=crop" alt="Desarrollo Web">
+                    </div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Aplicaciones web robustas y escalables con UX que convierte visitantes en clientes.</p>
+                    <ul class="servicio-list">
+                        <li>→ Aplicaciones web a medida</li>
+                        <li>→ E-commerce y marketplaces</li>
+                        <li>→ Sistemas ERP/CRM</li>
+                        <li>→ APIs y microservicios</li>
+                    </ul>
+                </div>
+                <div class="servicio-card featured">
+                    <div class="servicio-badge">Más solicitado</div>
+                    <div class="servicio-icon">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop" alt="Apps Móviles">
+                    </div>
+                    <h3>Apps Móviles</h3>
+                    <p>Aplicaciones nativas y multiplataforma que tus usuarios amarán.</p>
+                    <ul class="servicio-list">
+                        <li>→ Apps nativas iOS/Android</li>
+                        <li>→ Flutter / React Native</li>
+                        <li>→ UX/UI mobile-first</li>
+                        <li>→ Publicación en stores</li>
+                    </ul>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop" alt="Automatización">
+                    </div>
+                    <h3>Automatización</h3>
+                    <p>Eliminamos tareas repetitivas y optimizamos tus procesos de negocio.</p>
+                    <ul class="servicio-list">
+                        <li>→ Automatización de procesos</li>
+                        <li>→ Integraciones con APIs</li>
+                        <li>→ Bots y workflows</li>
+                        <li>→ Migración de datos</li>
+                    </ul>
+                </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=400&h=300&fit=crop" alt="Consultoría">
+                    </div>
+                    <h3>Consultoría Tech</h3>
+                    <p>Te ayudamos a tomar las mejores decisiones tecnológicas.</p>
+                    <ul class="servicio-list">
+                        <li>→ Arquitectura de software</li>
+                        <li>→ Selección de tecnologías</li>
+                        <li>→ Auditoría de código</li>
+                        <li>→ Planificación de producto</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIENES SOMOS - MINIMALISTA -->
+    <section class="nosotros-section" id="nosotros">
+        <video autoplay muted loop playsinline class="nosotros-video">
+            <source src="img/quienes-looped.mp4" type="video/mp4">
+        </video>
+        <div class="nosotros-overlay"></div>
+        <div class="nosotros-wrapper">
+            <div class="container">
+                <div class="nosotros-header">
+                    <span class="nosotros-tag">Sobre nosotros</span>
+                    <h2 class="nosotros-title">
+                        Somos el equipo que<br>
+                        <span class="highlight">construye el futuro</span><br>
+                        de tu negocio
+                    </h2>
+                </div>
+
+                <div class="nosotros-intro">
+                    <p class="nosotros-lead">
+                        No somos una fábrica de software. Somos tu socio tecnológico.
+                        Cada proyecto que tomamos lo tratamos como propio, porque entendemos
+                        que detrás de cada línea de código hay un negocio que necesita crecer.
+                    </p>
+                </div>
+
+                <div class="nosotros-pillars">
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Velocidad</h3>
+                        <p>Entregamos rápido sin sacrificar calidad. Tu tiempo vale y lo respetamos.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="6"></circle>
+                                <circle cx="12" cy="12" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3>Precisión</h3>
+                        <p>Código limpio, testing riguroso, documentación completa. Sin atajos.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Confianza</h3>
+                        <p>Transparencia total. Sabés en qué va tu proyecto en todo momento.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Resultados</h3>
+                        <p>No medimos éxito en líneas de código, sino en impacto real en tu negocio.</p>
+                    </div>
+                </div>
+
+                <div class="nosotros-stats-row">
+                    <div class="nosotros-stat">
+                        <span class="nosotros-stat-number">+150</span>
+                        <span class="nosotros-stat-label">Proyectos</span>
+                    </div>
+                    <div class="nosotros-stat-divider"></div>
+                    <div class="nosotros-stat">
+                        <span class="nosotros-stat-number">+50</span>
+                        <span class="nosotros-stat-label">Clientes activos</span>
+                    </div>
+                    <div class="nosotros-stat-divider"></div>
+                    <div class="nosotros-stat">
+                        <span class="nosotros-stat-number">5</span>
+                        <span class="nosotros-stat-label">Años</span>
+                    </div>
+                    <div class="nosotros-stat-divider"></div>
+                    <div class="nosotros-stat">
+                        <span class="nosotros-stat-number">24/7</span>
+                        <span class="nosotros-stat-label">Soporte</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="porque" id="porque">
+        <div class="container">
+            <div class="porque-grid">
+                <div class="porque-content">
+                    <h2 class="section-title">
+                        <span class="title-line">No somos</span>
+                        <span class="title-line highlight">una agencia más</span>
+                    </h2>
+                    <p class="porque-text">
+                        En ApexCode no vendemos humo. Entregamos software funcional, probado y documentado.
+                    </p>
+                    <div class="porque-features">
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Código limpio y documentado</h4>
+                                <p>Tu equipo podrá continuar el trabajo sin problemas.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Metodologías ágiles</h4>
+                                <p>Sprints semanales con entregables reales.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Soporte post-entrega</h4>
+                                <p>Garantía de 3 meses y soporte continuo.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div>
+                                <h4>Tecnologías modernas</h4>
+                                <p>React, Node.js, Python, Laravel, Flutter.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="porque-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=1000&fit=crop" alt="Equipo ApexCode">
+                    <div class="image-badge">EQUIPO APEXCODE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="proceso" id="proceso">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line">Cómo</span>
+                <span class="title-line highlight">trabajamos</span>
+            </h2>
+            <div class="proceso-timeline">
+                <div class="proceso-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Descubrimiento</h3>
+                        <p>Entendemos tu negocio, tus usuarios y tus objetivos.</p>
+                    </div>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Diseño y prototipo</h3>
+                        <p>Ves cómo quedará antes de escribir una línea de código.</p>
+                    </div>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Desarrollo iterativo</h3>
+                        <p>Sprints de 2 semanas con entregables funcionales.</p>
+                    </div>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Testing y QA</h3>
+                        <p>Software estable y libre de bugs críticos.</p>
+                    </div>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Lanzamiento y soporte</h3>
+                        <p>Deploy a producción y soporte continuo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonios" id="testimonios">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line">Lo que dicen</span>
+                <span class="title-line highlight">nuestros clientes</span>
+            </h2>
+            <div class="testimonios-grid">
+                <div class="testimonio-card">
+                    <div class="testimonio-quote">"</div>
+                    <p class="testimonio-text">ApexCode transformó completamente nuestra operación. El sistema redujo nuestros tiempos de procesamiento en un 70%.</p>
+                    <div class="testimonio-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Carlos Mendoza">
+                        <div>
+                            <h4>Carlos Mendoza</h4>
+                            <p>CEO, LogiTech Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonio-card">
+                    <div class="testimonio-quote">"</div>
+                    <p class="testimonio-text">50,000 descargas en el primer mes y una calificación de 4.8 estrellas. Increíble trabajo.</p>
+                    <div class="testimonio-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="María Fernández">
+                        <div>
+                            <h4>María Fernández</h4>
+                            <p>Fundadora, FitLife App</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonio-card">
+                    <div class="testimonio-quote">"</div>
+                    <p class="testimonio-text">Su consultoría tecnológica nos ahorró más de $100K en infraestructura. Entienden de negocio.</p>
+                    <div class="testimonio-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Roberto Silva">
+                        <div>
+                            <h4>Roberto Silva</h4>
+                            <p>CTO, FinanceHub</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section class="tecnologias" id="tecnologias">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-line">Stack</span>
+                <span class="title-line highlight">tecnológico</span>
+            </h2>
+            <div class="tech-grid">
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                    <span>React</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                    <span>Node.js</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                    <span>Python</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="Laravel">
+                    <span>Laravel</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter">
+                    <span>Flutter</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS">
+                    <span>AWS</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+                    <span>Docker</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                    <span>PostgreSQL</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                    <span>MongoDB</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript">
+                    <span>TypeScript</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                    <span>JavaScript</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js">
+                    <span>Vue.js</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular">
+                    <span>Angular</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+                    <span>Firebase</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                    <span>Git</span>
+                </div>
+                <div class="tech-logo-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux">
+                    <span>Linux</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="cta-final" id="contacto">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">
+                    ¿Listo para<br>
+                    <span class="highlight">transformar</span><br>
+                    tu negocio?
+                </h2>
+                <p class="cta-subtitle">Contanos tu idea y te mostramos cómo la hacemos realidad</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" name="nombre" placeholder="Tu nombre *" required>
+                        <input type="email" name="email" placeholder="Tu email *" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" name="empresa" placeholder="Nombre de tu empresa">
+                        <input type="tel" name="telefono" placeholder="Teléfono">
+                    </div>
+                    <select name="servicio" required>
+                        <option value="" disabled selected>¿Qué servicio te interesa?</option>
+                        <option value="web">Desarrollo Web</option>
+                        <option value="movil">App Móvil</option>
+                        <option value="automatizacion">Automatización</option>
+                        <option value="consultoria">Consultoría Tech</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <textarea name="mensaje" placeholder="Contanos sobre tu proyecto *" required></textarea>
+                    <button type="submit" class="btn btn-submit">ENVIAR MENSAJE →</button>
+                </form>
+                <div class="cta-alternatives">
+                    <p>O contactanos directamente:</p>
+                    <div class="direct-contact">
+                        <a href="mailto:contacto@apexcode.dev" class="contact-link">📧 contacto@apexcode.dev</a>
+                        <a href="tel:+5491100000000" class="contact-link">📱 +54 9 11 0000-0000</a>
+                        <a href="https://wa.me/5491100000000" target="_blank" class="contact-link">💬 WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="img/logonegro.png" alt="ApexCode" class="footer-logo">
+                    <p>Desarrollo digital & software<br>que transforma negocios</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <a href="#servicios">Desarrollo Web</a>
+                    <a href="#servicios">Apps Móviles</a>
+                    <a href="#servicios">Automatización</a>
+                    <a href="#servicios">Consultoría Tech</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <a href="#nosotros">Sobre Nosotros</a>
+                    <a href="#proceso">Proceso</a>
+                    <a href="#testimonios">Testimonios</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Seguinos</h4>
+                    <div class="social-links">
+                        <a href="https://linkedin.com" target="_blank" class="social-link">LinkedIn</a>
+                        <a href="https://github.com" target="_blank" class="social-link">GitHub</a>
+                        <a href="https://instagram.com" target="_blank" class="social-link">Instagram</a>
+                        <a href="https://twitter.com" target="_blank" class="social-link">X / Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ApexCode. Todos los derechos reservados.</p>
+                <p>Hecho con 💻 y mucho ☕ por ApexCode</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
